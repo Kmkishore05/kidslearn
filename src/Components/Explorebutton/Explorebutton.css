@@ -1,0 +1,108 @@
+.container3 {
+    display: flex;
+    flex-wrap: wrap; /* Allow items to wrap to the next line */
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(to bottom, rgba(0, 157, 255, 0.952), #fff);
+    width: 100%;
+    min-height: 100vh;
+    box-sizing: border-box;
+    gap: 20px; /* Add space between the image buttons */
+}
+
+.image-button {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Center content vertically */
+    align-items: center;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 50%; /* Make the box a circle */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    text-align: center;
+    background-color: #f9f9f9;
+    width: 150px; /* Set a consistent width for all buttons */
+    height: 150px; /* Set height equal to width to make it a circle */
+    box-sizing: border-box;
+    overflow: hidden; /* Ensure images and text do not overflow the circle */
+    position: relative; /* For positioning text */
+}
+
+.image-button img {
+    width: 70%; /* Adjust width to fit better within the circle */
+    height: auto; /* Maintain aspect ratio */
+    max-height: 70%; /* Ensure image doesn’t exceed the circle */
+    object-fit: contain; /* Fit the image inside the circle without cropping */
+    transition: transform 0.3s ease; /* Add transition for hover effect */
+}
+
+.image-button p {
+    font-size: 12px; /* Adjust font size */
+    color: #333;
+    margin-top: 10px; /* Space between image and text */
+    text-align: center;
+    transition: opacity 0.3s ease; /* Add transition for opacity change */
+}
+
+.image-button:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.image-button:hover img {
+    transform: scale(1.1);
+}
+
+.image-button:hover p {
+    opacity: 0.7; /* Slightly fade the text on hover */
+}
+
+/* Media Queries */
+@media (max-width: 1200px) {
+    .container3 {
+        padding: 15px;
+    }
+
+    .image-button {
+        width: 120px; /* Adjust size for medium screens */
+        height: 120px;
+    }
+
+    .image-button p {
+        font-size: 10px; /* Adjust font size for medium screens */
+    }
+}
+
+@media (max-width: 768px) {
+    .container3 {
+        padding: 10px;
+        gap: 15px; /* Reduce space between buttons */
+    }
+
+    .image-button {
+        width: 100px; /* Adjust size for smaller screens */
+        height: 100px;
+    }
+
+    .image-button p {
+        font-size: 9px; /* Adjust font size for smaller screens */
+    }
+}
+
+@media (max-width: 480px) {
+    .container3 {
+        padding: 5px;
+        gap: 10px; /* Further reduce space between buttons */
+    }
+
+    .image-button {
+        width: 80px; /* Adjust size for very small screens */
+        height: 80px;
+    }
+
+    .image-button p {
+        font-size: 8px; /* Adjust font size for very small screens */
+    }
+}

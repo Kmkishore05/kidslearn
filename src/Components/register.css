@@ -1,0 +1,87 @@
+/* Container to center the registration form */
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-image: url('back.jpeg'); /* Add your background image here */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 2rem;
+}
+
+/* Wrapper for the registration form */
+.register-wrapper {
+  width: 100%;
+  max-width: 400px;
+  background-color: rgba(255, 255, 255, 0.402); /* Slightly transparent white background */
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px); /* Apply blur effect */
+}
+
+/* Title styling */
+.register-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #333333; /* Dark text color */
+}
+
+/* Error message styling */
+.register-error {
+  color: #e53e3e; /* Red color for error messages */
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+/* Input field styling */
+.register-input {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: 1px solid #cbd5e0; /* Light gray border */
+  border-radius: 4px;
+  font-size: 1rem;
+  color: #333333; /* Dark text color */
+  background-color: #f7fafc; /* Light background color for inputs */
+}
+
+.register-input:focus {
+  border-color: #3182ce; /* Blue border on focus */
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(49, 130, 206, 0.5); /* Light blue glow on focus */
+}
+
+/* Button styling */
+.register-button {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #3182ce; /* Blue background for button */
+  color: #ffffff; /* White text color */
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.register-button:hover {
+  background-color: #2b6cb0; /* Darker blue on hover */
+}
+
+/* Link styling */
+.register-link {
+  color: #000000; /* Blue text color */
+  text-decoration: none;
+  font-size: 0.875rem; /* Smaller text size */
+  display: inline-block;
+  margin-top: 1rem;
+}
+
+.register-link:hover {
+  text-decoration: underline; /* Underline on hover */
+}

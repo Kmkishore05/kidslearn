@@ -1,0 +1,45 @@
+import React from 'react';
+import { Link } from 'react-router-dom';
+import './Programs.css';
+import program_1 from '../../assets/program-1.png';
+import program_2 from '../../assets/program-2.png';
+import program_3 from '../../assets/program-3.png';
+import program_icon_1 from '../../assets/program-icon-1.png';
+import program_icon_2 from '../../assets/program-icon-2.png';
+import program_icon_3 from '../../assets/program-icon-3.png';
+
+const Programs = () => {
+  return (
+    <div className='programs-container'>
+      <div className="program">
+        <Link to="/twodivisionpage2">
+          <img src={program_1} alt=""/>
+          <div className='caption'>
+            <img src={program_icon_1} alt="" />
+            <p>Robotics</p>
+          </div>
+        </Link>
+      </div>
+      <div className="program">
+        <Link to="/twodivisionpage">
+          <img src={program_2} alt=""/>
+          <div className='caption'>
+            <img src={program_icon_2} alt="" />
+            <p>Space</p>
+          </div>
+        </Link>
+      </div>
+      <div className="program">
+        <Link to="/twodivisionpage3">
+          <img src={program_3} alt=""/>
+          <div className='caption'>
+            <img src={program_icon_3} alt="" />
+            <p>Math</p>
+          </div>
+        </Link>
+      </div>
+    </div>
+  );
+};
+
+export default Programs;

@@ -1,0 +1,29 @@
+/* Styling for the Google Sign-In section */
+.google-signin-container {
+    margin-top: 1.5rem;
+    text-align: center;
+}
+
+/* Styling for the "Continue with" text */
+.continue-p {
+    font-size: 0.875rem;
+    color: #666666; /* Medium gray for the text */
+    margin-bottom: 1rem;
+}
+
+/* Styling for the Google Sign-In button or image */
+.google-signin-button {
+    display: inline-block;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    width: 150px; /* Adjust width as needed */
+    height: auto; /* Maintain aspect ratio */
+}
+
+/* Hover effect for the Google Sign-In button or image */
+.google-signin-button:hover {
+    transform: scale(1.05); /* Slightly enlarge on hover */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Darker shadow on hover */
+}

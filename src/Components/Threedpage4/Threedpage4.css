@@ -1,0 +1,35 @@
+.app-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+  }
+  
+  .header {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 1.5rem; /* Reduced font size */
+    flex-shrink: 0; 
+    color: black;
+  }
+  
+  .user-guide {
+    text-align: center;
+    margin: 10px 0;
+    font-size: 1rem; /* Reduced font size */
+    padding: 0 20px;
+  }
+  
+  .user-guide ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .user-guide li {
+    margin: 5px 0;
+  }
+  
+  .canvas-container {
+    flex: 1; 
+    position: relative;
+  }
+  

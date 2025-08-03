@@ -1,0 +1,116 @@
+/* Container and card layout */
+/* Profile.css */
+.profile-container {
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  width: 80vw;
+}
+
+
+.profile-card {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px; /* Increased padding for more space inside the card */
+  height: 90vh; /* Increased height for the card */
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+  width: 80%; /* Adjusted width to fill the container */
+  max-width: 90%; /* Adjusted max-width for a larger card */
+  margin: 0;
+}
+
+/* Remaining styles remain the same */
+.profile-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.profile-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: column;
+}
+
+.profile-picture {
+  position: relative;
+}
+
+.profile-image {
+  border-radius: 50%;
+  width: 100px; /* Increased size of the profile image */
+  height: 100px;
+  object-fit: cover;
+}
+
+.camera-icon {
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+  background-color: white;
+  border-radius: 50%;
+  padding: 5px; /* Increased padding for the camera icon */
+  font-size: 1.2rem; /* Increased icon size */
+  cursor: pointer;
+  color:black;
+}
+
+.camera-icon:hover {
+  background-color: #f0f0f0;
+}
+
+.profile-details {
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* Increased gap between fields */
+  flex: 1;
+  width: 100%;
+}
+
+.profile-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.profile-field label {
+  font-size: 0.8rem;
+  color: #777;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: bold;
+}
+
+.profile-input {
+  font-size: 1rem; /* Slightly increased input font size */
+  border: none;
+  border-bottom: 2px solid #ccc;
+  padding: 8px; /* Increased padding for inputs */
+  color: #333;
+  width: 100%;
+}
+
+.profile-input:focus {
+  border-bottom: 2px solid #f00;
+  outline: none;
+}
+
+.save-button {
+  background-color: #ff4d4d;
+  color: white;
+  font-size: 1.2rem; /* Increased font size for the save button */
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px; /* Increased padding for the button */
+  cursor: pointer;
+  margin-top: 30px; /* Increased margin for more space above the button */
+  width: 100%;
+}
+
+.save-button:hover {
+  background-color: #e63939;
+}

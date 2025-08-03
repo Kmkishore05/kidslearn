@@ -1,0 +1,212 @@
+.qr-page {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  border-radius: 12px;
+  background-image: url('../../assets/space.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+  position: relative;
+  padding-left: 60px;
+}
+
+.logo {
+  max-height: 50px;
+  position: absolute;
+  left: 20px;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  color: #f0f8ff; /* Light color for title text */
+  flex-grow: 1;
+}
+
+.content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.qr-section {
+  flex: 1 1 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.qr-code {
+  width: 200px;
+  height: 200px;
+  margin-bottom: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.qr-code:hover {
+  transform: scale(1.1);
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.info-button {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #ffffff; /* Light color for info button */
+}
+
+.procedure {
+  flex: 1 1 300px;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.7); /* Slightly darker semi-transparent black background */
+  border-radius: 8px;
+  color: #ffffff; /* White color for text */
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.procedure h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #ffeb3b; /* Light yellow for headings */
+}
+
+.procedure p {
+  margin: 5px 0;
+  line-height: 1.6;
+  color: black; /* White color for paragraph text */
+}
+
+.description {
+  flex: 1 1 300px;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.8); /* Semi-transparent black background */
+  border-radius: 8px;
+  color: #f0f8ff; /* Light color for text */
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.description h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #ffeb3b; /* Light yellow for headings */
+}
+
+.description p {
+  margin: 5px 0;
+  line-height: 1.6;
+  color: #f0f8ff; /* Light color for paragraph text */
+}
+
+button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+button:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+
+button:focus {
+  outline: none;
+  box-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+}
+
+@media (max-width: 1024px) {
+  .title {
+    font-size: 1.8rem;
+  }
+
+  .qr-code {
+    width: 180px;
+    height: 180px;
+  }
+
+  .procedure, .description {
+    flex: 1 1 250px;
+    padding: 15px;
+  }
+
+  button {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: center;
+    padding-left: 0;
+  }
+
+  .logo {
+    position: static;
+    margin-bottom: 10px;
+  }
+
+  .title {
+    font-size: 1.6rem;
+    text-align: center;
+  }
+
+  .qr-code {
+    width: 150px;
+    height: 150px;
+  }
+
+  .procedure, .description {
+    flex: 1 1 100%;
+    padding: 10px;
+  }
+
+  button {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 480px) {
+  .qr-page {
+    padding: 15px;
+  }
+
+  .title {
+    font-size: 1.4rem;
+  }
+
+  .logo {
+    margin-bottom: 10px;
+    max-height: 40px;
+  }
+
+  .qr-code {
+    width: 120px;
+    height: 120px;
+  }
+
+  .procedure, .description {
+    padding: 8px;
+  }
+
+  button {
+    font-size: 10px;
+    padding: 6px 12px;
+  }
+}

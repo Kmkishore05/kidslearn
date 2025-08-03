@@ -1,0 +1,158 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #1c1e23;
+    color: #fff;
+}
+
+.hero-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 0 20px; /* Adjusted for better responsiveness */
+    background-color: #1c1e23;
+    background-image: url('../../assets/spaback.jpg');
+    background-size: cover;
+    background-position: center;
+    text-align: center; /* Centered text for better alignment */
+}
+
+.content {
+    max-width: 100%; /* Adjusted for responsiveness */
+    padding: 0 20px; /* Added padding for better alignment */
+}
+
+.title {
+    font-size: 2.5rem; /* Adjusted for better readability on smaller screens */
+    font-weight: bold;
+    margin-bottom: 20px; /* Reduced margin for smaller screens */
+    font-family: 'Courier New', Courier, monospace;
+    margin-left: 30px;
+}
+
+.subtitle {
+    font-size: 1rem; /* Adjusted for better readability on smaller screens */
+    margin-bottom: 20px;
+    
+}
+
+/* Search Bar */
+.search-bar {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 50px;
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    width: 100%;
+    max-width: 500px; /* Ensures search bar is not too wide on large screens */
+    margin: 0 auto; /* Centers the search bar horizontally */
+}
+
+.search-bar input {
+    border: none;
+    outline: none;
+    padding: 10px;
+    flex-grow: 1;
+    border-radius: 50px;
+}
+
+.search-bar button {
+    background-color: #00a95c;
+    border: none;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.search-bar button svg {
+    fill: #fff;
+}
+
+.link {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1rem;
+    margin-top: 20px;
+    display: inline-block;
+}
+
+.astronaut img {
+    max-width: 200px; /* Adjusted for better responsiveness */
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+    position: absolute;
+    background-color: white;
+    border: 1px solid #ccc;
+    width: calc(100% - 40px); /* Adjusted for better alignment */
+    max-height: 150px;
+    overflow-y: auto;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    margin-top: 5px;
+    border-radius: 4px;
+    z-index: 1000;
+}
+
+.dropdown-item {
+    padding: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #333;
+}
+
+.dropdown-item:hover {
+    background-color: #f5f5f5;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 0 10px; /* Less padding on smaller screens */
+    }
+
+    .title {
+        font-size: 2rem; /* Adjusted for smaller screens */
+        margin-bottom: 15px; /* Adjust margin for smaller screens */
+    }
+
+    .subtitle {
+        font-size: 0.9rem; /* Adjusted for smaller screens */
+        margin-bottom: 15px; /* Adjust margin for smaller screens */
+    }
+
+    .search-bar {
+        padding: 8px 16px;
+        max-width: 100%; /* Ensures search bar fits on smaller screens */
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-section {
+        flex-direction: column;
+        align-items: center;
+        padding: 0 5px; /* Less padding for very small screens */
+    }
+
+    .title {
+        font-size: 1.5rem; /* Further adjustment for very small screens */
+        margin-bottom: 10px; /* Further adjust margin for very small screens */
+    }
+
+    .subtitle {
+        font-size: 0.8rem; /* Further adjustment for very small screens */
+        margin-bottom: 10px; /* Further adjust margin for very small screens */
+    }
+
+    .search-bar {
+        padding: 6px 12px;
+    }
+
+    .astronaut img {
+        max-width: 150px; /* Adjusted for very small screens */
+    }
+}
